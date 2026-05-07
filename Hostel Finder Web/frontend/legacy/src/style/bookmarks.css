@@ -1,0 +1,73 @@
+.bookmark-container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.bookmark-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+  margin : 20px;
+}
+
+#searchBar {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.chat-view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.chat-view:hover {
+  background: #eef3f9;
+}
+
+.chat-info {
+  flex: 1;
+}
+
+.chat-info h3 {
+  margin: 0;
+  color: #004080;
+}
+
+.chat-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.bookmark-icon {
+  width: 35px;
+  height: 35px;
+  background: #fff;          /* white circle background */
+  border-radius: 50%;        /* circle shape */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+                /* gray heart by default */
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: color 0.3s ease;
+  color: #e63946;
+}
+
+.bookmark-icon.active {
+              /* red when active */
+}

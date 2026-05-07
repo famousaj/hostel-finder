@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Bookings</title>
+  <link rel="stylesheet" href="../style/indexstyle.css">
+  <link rel="stylesheet" href="../style/bookings.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">Hostel Finder</div>
+    <nav>
+      <a href="../../index.html">Hostels</a>
+      <a href="./bookmarks.html">Bookmarks</a>
+      <a href="./bookings.html">Bookings</a>
+      <a href="#">Contact</a>
+      <div class="user-menu">
+        <span class="user-icon"><img src="../assets/profileoutline.png" alt="" style="width:30px;height:30px;"></span>
+        <span id="userText"></span>
+        <div class="dropdown" id="userDropdown">
+          <p id="welcomeText"></p>
+          <a href="#" id="signOut">Sign Out</a>
+          <a href="./signin.html" id="signIn">Sign In</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="booking-container">
+    <h2>My Bookings</h2>
+    <input type="text" id="searchBar" placeholder="Search by hostel name or city ">
+
+    <div id="bookingList"></div>
+  </main>
+
+  <script src="../scripts/bookings.js" type="module"></script>
+</body>
+</html>

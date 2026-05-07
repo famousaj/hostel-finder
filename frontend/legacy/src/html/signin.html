@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/styles.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="login-card">
+        <form id="loginform"> 
+
+            <h2> Welcome Back</h2>
+            <p> Please Sign In</p>
+
+            <div class="input-field ">
+                
+                <input id="upEmail1" type="email" placeholder="@gmail.com">  
+                <small id="emailHint" style="color:red; display:none;">
+                    Your email must include the @ symbol
+                </small>
+  
+
+            </div>
+
+            <div class="input-field">
+                
+                <input id="upPass" type="password" placeholder="Password">
+            
+            </div>
+
+            <button type="submit" id="btnSignin"> SignIn</button>
+
+            <div class="footer-links">
+
+                <a href="./forgot.html" id = "aForgot">Forgot Password?</a>
+                <span>New Here? <a href="../html/index.html"> Create Account</a></span>
+
+            </div>
+            
+        </form>
+
+
+    </div>
+
+    
+    <script src="../scripts/login.js" type="module"></script>
+
+</body>
+</html>

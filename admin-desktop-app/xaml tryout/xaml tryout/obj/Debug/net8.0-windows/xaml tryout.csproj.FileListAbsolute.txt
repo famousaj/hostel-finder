@@ -1,0 +1,19 @@
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\bin\Debug\net8.0-windows\xaml tryout.exe
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\bin\Debug\net8.0-windows\xaml tryout.deps.json
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\bin\Debug\net8.0-windows\xaml tryout.runtimeconfig.json
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\bin\Debug\net8.0-windows\xaml tryout.dll
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\bin\Debug\net8.0-windows\xaml tryout.pdb
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout_MarkupCompile.cache
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout.g.resources
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout.AssemblyInfo.cs
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout.dll
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\refint\xaml tryout.dll
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout.pdb
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\xaml tryout.genruntimeconfig.cache
+C:\Users\PC\Desktop\programs\Red\Hostel Finder C#\xaml tryout\xaml tryout\obj\Debug\net8.0-windows\ref\xaml tryout.dll

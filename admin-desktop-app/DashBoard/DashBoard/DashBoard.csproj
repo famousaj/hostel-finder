@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\Back-Image.jpg" />
+    <None Remove="Images\emai.png" />
+    <None Remove="Images\password.png" />
+    <None Remove="Images\person.png" />
+    <None Remove="Images\RLLogo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Model\" />
+    <Folder Include="ViewModel\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Back-Image.jpg" />
+    <Resource Include="Images\emai.png" />
+    <Resource Include="Images\password.png" />
+    <Resource Include="Images\person.png" />
+    <Resource Include="Images\RLLogo.png" />
+  </ItemGroup>
+
+</Project>

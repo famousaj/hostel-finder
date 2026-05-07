@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hostel Listings</title>
+  <link rel="stylesheet" href="./src/style/indexstyle.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+<header class="navbar">
+  <div class="logo">Hostel Finder</div>
+  <nav> 
+    <a href="#">Hostels</a>
+    <a href="src/html/bookmarks.html">Bookmarks</a>
+    <a href="src/html/bookings.html">Bookings</a>
+    <a href="#">Contact</a>
+
+    <!-- User Menu -->
+    <div class="user-menu">
+      <span class="user-icon"> <img src="src/assets/profileoutline.png" alt="" style="width: 30px; height: 30px; "></span>
+      <span id="userText"></span>
+      <div class="dropdown" id="userDropdown">
+        <p id="welcomeText"></p>
+        <a href="#" id="signOut" >Sign Out</a>
+        <a href="src/html/signin.html" id="signIn">Sign In</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+  <!-- Search Bar -->
+<div class="search-bar">
+  <h3>Search & Filter</h3>
+  <div class="grid-container">
+    <input type="text" id="searchName" placeholder="Search by name ">
+    <input type="text" id="cityFilter" placeholder="Filter by city…">
+    <input type="text" id="universityFilter" placeholder="Filter by university…">
+    <input type="number" id="maxRent" placeholder="Rent (KES)…">
+    <input type="number" id="minRooms" placeholder="Min rooms…">
+    <input type="text" id="gender" placeholder="Gender…">
+
+  </div>
+  <a href="#" id="clearFilters"> <h3>Clear all filters</h3></a>
+</div>
+<p id="resultsCount"></p>
+
+
+  <!-- Hostel Grid -->
+  <main class="hostel-grid" id="hostelGrid">
+    <!-- Cards will be injected here dynamically from Supabase -->
+  </main>
+
+  <script type="module" src="./src/scripts/hostels.js"></script>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Hostel Finder. All rights reserved.</p>
+  </footer>
+</body>
+</html>

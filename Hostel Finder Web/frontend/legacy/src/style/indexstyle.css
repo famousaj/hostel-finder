@@ -1,0 +1,294 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: #764ba2;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar nav a {
+  margin-left: 1rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar .btn {
+  background: #fff;
+  color: #764ba2;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+
+.user-menu {
+  position: relative;
+  display: inline-block;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.user-icon {
+  font-size: 20px;
+  margin-right: 5px;
+}
+
+#userText {
+  font-weight: bold;
+  color: #fff;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background: #fff;
+  color: #333;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  padding: 10px;
+  min-width: 180px;
+  z-index: 100;
+}
+
+.dropdown p {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+}
+
+.dropdown a {
+  display: block;       /* ensures links are visible */
+  padding: 8px 12px;    /* add spacing so it looks clickable */
+  text-decoration: none;
+  color: #764ba2;
+  margin: 5px 0;
+  border-radius: 4px;
+}
+#signOut {
+  color: #764ba2;       /* red for sign out */
+}
+
+#signIn {
+  color: #764ba2;       /* red for sign out */
+}
+.dropdown a:hover {
+  background: #f0f0f0;  /* highlight on hover */
+}
+
+.user-menu:hover .dropdown {
+  display: block;
+}
+
+/* Search Section */
+.search-section {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  background: #fff;
+}
+
+.search-section input {
+  width: 60%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.search-section button {
+  margin-left: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #764ba2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+/* Hostel Grid */
+.hostel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+
+.hostel-card {
+  position: relative;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align:left ;
+  padding-bottom: 1rem;
+}
+
+.hostel-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.favorite-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 35px;
+  height: 35px;
+  background: #fff;          /* white circle background */
+  border-radius: 50%;        /* circle shape */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: #ccc;               /* gray heart by default */
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: color 0.3s ease;
+}
+
+.favorite-icon.active {
+  color: #e63946;            /* red when active */
+}
+
+
+
+.hostel-card h3 {
+  margin: 0.5rem 0;
+  margin-left: 15px;
+}
+
+.location {
+  font-size: 0.9rem;
+  color: #666;
+  margin-left: 15px;
+  padding: 2px;
+}
+
+.price {
+  font-weight: bold;
+  margin: 0.5rem 0;
+  margin-left: 15px;
+  color: #764ba2;
+  margin-bottom: 15px;
+  padding: 2px;
+}
+
+.university{
+  font-size: 0.9rem;
+  color: #666;
+  margin-left: 15px;
+  padding: 2px;
+}
+
+.rooms{
+
+  font-size: 0.9rem;
+  color: #666;
+  margin-left: 15px;
+  padding: 2px;
+
+}
+
+.gender{
+
+    font-size: 0.9rem;
+  color: #666;
+  margin-left: 15px;
+  padding: 2px;
+
+}
+
+
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid#764ba2;
+  background: #fff;
+  color: #764ba2;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  padding: 0.5rem 1rem;
+  background: #764ba2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  background: #764ba2;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+
+.search-bar{
+  height: fit-content;
+  width: fit content;
+  justify-self: center;
+  margin-top: 20px;
+  box-shadow: #333;
+ /* border: 1px solid black;*/
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  padding: 30px;
+
+  
+}
+
+.grid-container{
+    display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1 1 1;
+
+}
+.search-bar input{
+  height: 30px;
+  width: 350px;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 10px;
+  
+  background-color: #ffff; /* Light gray background */
+  color: #333;               /* Dark gray text */
+  border: 1px solid #535354; /* Blue border */
+}
+
+.search-bar input::placeholder{
+
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+
+.search-bar a {
+  color:#764ba2;
+  text-decoration: none;
+}
+

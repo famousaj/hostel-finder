@@ -1,0 +1,144 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #673ab7;
+  padding: 10px 20px;
+  color: #fff;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.navbar nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.navbar nav a:hover {
+  text-decoration: underline;
+}
+
+.user-menu {
+  display: inline-block;
+  position: relative;
+}
+
+.user-menu img {
+  border-radius: 50%;
+}
+
+.user-menu .dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  background: #fff;
+  color: #333;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.user-menu:hover .dropdown {
+  display: block;
+}
+
+/* Container Layout */
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Left Section (Image Slider) */
+.left-section {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.slider {
+  width: 100%;
+  height: 350px;
+  background: #eee;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right Section (Details) */
+.right-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.right-section h2 {
+  margin-top: 0;
+  color: #673ab7;
+}
+
+.right-section p {
+  margin: 6px 0;
+}
+
+.right-section a {
+  color: #673ab7;
+  text-decoration: none;
+  margin: 8px 0;
+}
+
+.right-section a:hover {
+  text-decoration: underline;
+}
+
+/* Status Dropdown */
+label {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+select {
+  padding: 6px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Delete Button */
+#deleteBooking {
+  margin-top: 20px;
+  padding: 10px 15px;
+  background-color: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#deleteBooking:hover {
+  background-color: #c62828;
+}

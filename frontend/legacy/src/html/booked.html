@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Details</title>
+  <link rel="stylesheet" href="../style/booked.css">
+  <link rel="stylesheet" href="../style/indexstyle.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+<header class="navbar">
+  <div class="logo">Hostel Finder</div>
+  <nav> 
+    <a href="../../index.html">Hostels</a>
+    <a href="#">Bookmarks</a>
+    <a href="#">Bookings</a>
+    <a href="#">Contact</a>
+
+    <!-- User Menu -->
+    <div class="user-menu">
+      <span class="user-icon"> <img src="../assets/profileoutline.png" alt="" style="width: 30px; height: 30px; "></span>
+      <span id="userText"></span>
+      <div class="dropdown" id="userDropdown">
+        <p id="welcomeText"></p>
+        <a href="#" id="signOut" >Sign Out</a>
+        <a href="./signin.html" id="signIn">Sign In</a>
+      </div>
+    </div>
+  </nav>
+</header>
+  
+<div class="container">
+  <div class="left-section">
+    <!-- Image slider -->
+    <div id="imageSlider" class="slider"></div>
+  </div>
+
+  <div class="right-section">
+    <h2 id="hostelName"></h2>
+    <p id="location"></p>
+    <p id="university"></p>
+    <p id="distance"></p>
+    <p id="rent"></p>
+    <p id="rooms"></p>
+    <p id="roommates"></p>
+    <a id="mapsLink" target="_blank">View on Google Maps</a>
+    <p id="agent"></p>
+
+    <label for="status">Status:</label>
+    <select id="status">
+      <option value="TBD">TBD</option>
+      <option value="Visited">Visited</option>
+    </select>
+
+    <button id="deleteBooking">Delete Booking</button>
+  </div>
+</div>
+
+
+
+
+
+  <script src="../scripts/booked.js" type="module"> </script>
+</body>
+</html>

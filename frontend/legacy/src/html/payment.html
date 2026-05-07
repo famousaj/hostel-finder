@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment</title>
+  <link rel="stylesheet" href="../style/payment.css">
+  <link rel="stylesheet" href="../style/indexstyle.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+<header class="navbar">
+  <div class="logo">Hostel Finder</div>
+  <nav> 
+    <a href="../../index.html">Hostels</a>
+    <a href="#">Bookmarks</a>
+    <a href="#">Bookings</a>
+    <a href="#">Contact</a>
+
+    <!-- User Menu -->
+    <div class="user-menu">
+      <span class="user-icon"> <img src="../assets/profileoutline.png" alt="" style="width: 30px; height: 30px; "></span>
+      <span id="userText"></span>
+      <div class="dropdown" id="userDropdown">
+        <p id="welcomeText"></p>
+        <a href="#" id="signOut" >Sign Out</a>
+        <a href="./signin.html" id="signIn">Sign In</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="payment-container">
+  <h2>Confirm Your Booking</h2>
+  <div id="bookingSummary"></div>
+
+  <form id="paymentForm">
+
+        <!-- M-Pesa Section -->
+    <h3>Pay with M-Pesa</h3>
+    <div id="mpesa-section">
+      <label for="mpesaPhone">Phone Number:</label>
+      <input type="tel" id="mpesaPhone" placeholder="07XXXXXXXX">
+      <button type="button" id="mpesaSubmit" class="btn-primary">Submit</button>
+    </div>
+
+    <!-- PayPal Section -->
+    <h3>Pay with PayPal</h3>
+    <div id="paypal-button-container"></div>
+
+
+  </form>
+</main>
+
+
+
+
+  <script src="../scripts/payment.js" type="module"></script>
+  <script src="https://www.paypal.com/sdk/js?client-id=AZuCGLNDG5qed2RRlVIfUWhUznrIfPVMzv3ARHWvbdIgi8w0AaF0PsteuDr7ZWzpWUXDrVBFUkBQ4B4j&currency=USD"></script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/styles.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="login-card">
+        <form id="loginform"> 
+
+            <h2> Welcome</h2>
+            <p> Please Sign UP</p>
+
+            <div class="input-field ">
+                
+                <input id="iptEmail1" type="email" placeholder="@gmail.com">
+                <small id="emailHint" style="color:red; display:none;">
+                    Your email must include the @ symbol
+                </small>
+                            
+
+            </div>
+
+            <div class="input-field">
+
+                <input id="iptPass1" type="password" placeholder="Password">
+            </div>
+
+
+            <div class="input-field">
+
+              <input id="iptPass2" type="password" placeholder=" ConfirmPassword">
+            </div>
+            <div class="password-strength" >
+            <div id="strength-bar"  ></div>
+            <p id="weakpass" ></p>
+            </div>
+            <button type="submit" id="btnSignup"> SignUp</button>
+
+            <div class="footer-links">
+
+                
+                <span>Already Have an Account? <a href="/src/html/signin.html"> SignIn</a></span>
+
+            </div>
+            
+        </form>
+
+
+    </div>
+
+        
+    <script src="../scripts/signup.js" type="module"></script>
+
+</body>
+</html>

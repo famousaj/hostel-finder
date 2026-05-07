@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/styles.css ">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="login-card" style="height: 450px;">
+        <form id="loginform"> 
+
+            <h2> Reset Password</h2>
+            <p> Please Enter The Registered Email</p>
+
+            <div class="input-field ">
+                
+                <input id="iptForgotEmail" type="email" placeholder="Enter Registered Email">
+                <small id="emailHint" style="color:red; display:none;">
+                    Your email must include the @ symbol
+                </small>
+
+            </div>
+
+            <div class="input-field ">
+                
+                <input id="iptForgotPassword" type="password" placeholder="Enter New Password">
+
+            </div>
+
+            <div class="input-field ">
+                
+                <input id="iptForgotPassword2" type="password" placeholder="Re-Enter Password">
+
+            </div>
+
+            <div class="password-strength" >
+                <div id="strength-bar"  ></div>
+                <p id="weakpass" ></p>
+            </div>
+
+            <button type="submit" id="btnForgot" style="margin-top: 5px;"> Submit</button>
+
+            <div id="output" style="display: none; ">
+                 <P >Password Successfully Updated!</P>
+            </div>
+
+                        
+            
+        </form>
+
+
+    </div>
+
+        
+    <script src="../scripts/reset.js" type="module"></script>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+}
+.bookmark-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 35px;
+  height: 35px;
+  background: #fff;          /* white circle background */
+  border-radius: 50%;        /* circle shape */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: #ccc;               /* gray heart by default */
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: color 0.3s ease;
+}
+
+.bookmark-icon.active {
+  color: #e63946;            /* red when active */
+}
+
+.back-arrow {
+  display: inline-block;
+  margin: 20px 30px;
+  font-size: 16px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-arrow:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+
+
+.details-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 40px auto;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.details-left {
+  flex: 1;
+  position: relative;
+  background: #000;
+}
+
+.image-slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.image-slider img {
+  width: 100%;
+  height: auto;
+  display: none;
+}
+
+.image-slider img.active {
+  display: block;
+}
+
+.bookmark-icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+  text-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+.details-right {
+  flex: 1;
+  padding: 30px;
+}
+
+.details-right h2 {
+  margin-top: 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.details-right p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.actions {
+  margin-top: 20px;
+}
+
+.btn, .btn-primary, .btn-secondary {
+  display: inline-block;
+  margin: 8px 10px 0 0;
+  padding: 10px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn {
+  background: #eee;
+  color: #333;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: #fff;
+  border: none;
+}
+
+.btn-secondary {
+  background: #28a745;
+  color: #fff;
+  border: none;
+}
+
+.btn:hover, .btn-primary:hover, .btn-secondary:hover {
+  opacity: 0.9;
+}
+
+
+/* Modal background */
+.modal {
+  display: none; /* hidden by default */
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal input{
+  
+  width: 80%;
+  padding: 10px;
+  margin: 15px 0;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+.modal label {
+  display: block;
+  margin-top: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.modal p{
+  padding: 5px;
+  font-size: medium;
+  
+}
+
+/* Modal box */
+.modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.modal-actions button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #6f42c1;
+  color: #fff;
+}
+
+.btn {
+  background: #ccc;
+  color: #333;
+}

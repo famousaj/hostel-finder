@@ -1,0 +1,57 @@
+.booking-container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.booking-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+  margin : 20px;
+}
+
+#searchBar {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.chat-view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.chat-view:hover {
+  background: #eef3f9;
+}
+
+.chat-info {
+  flex: 1;
+}
+
+.chat-info h3 {
+  margin: 0;
+  color: #004080;
+}
+
+.chat-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+
+
+

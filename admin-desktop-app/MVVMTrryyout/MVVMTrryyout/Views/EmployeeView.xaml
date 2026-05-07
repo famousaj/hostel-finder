@@ -1,0 +1,150 @@
+﻿<UserControl x:Class="MVVMTrryyout.Views.EmployeeView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:MVVMTrryyout.Views"
+             mc:Ignorable="d" Height="460" Width="863">
+    <Grid Margin="5,8,5,8">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="3*"/>
+        </Grid.ColumnDefinitions>
+
+
+        <TextBlock Text="Employee Manager"
+                   Grid.Row="0"
+                   Grid.Column="0"
+                   Grid.ColumnSpan="2"
+                   FontSize="40"
+                   HorizontalAlignment="Center" 
+                   Margin="5,8,5,8"
+                   Padding="3,3,3,3"
+                   />
+
+        <TextBox Name="txtID"
+                 Grid.Row="1"
+                 Grid.Column="1"
+                 FontSize="15" 
+                 Margin="5,8,5,8"
+                  Padding="3,3,3,3"
+                 Text ="{Binding Path= CurrentEmployee.Id}"/>
+
+
+        <TextBlock Text="ID: "
+                   Grid.Row="1"
+                   Grid.Column="0"
+                   FontSize="20"
+                   HorizontalAlignment="Right"
+                   Margin="5,8,5,8"
+                    Padding="3,3,3,3"/>
+
+
+
+        <TextBlock Text="Name: "
+                   Grid.Row="2"
+                   Grid.Column="0"
+                   FontSize="20"
+                   HorizontalAlignment="Right" 
+                   Margin="5,8,5,8"
+                    Padding="3,3,3,3"/>
+
+        <TextBox Name="txtBName"
+                 Grid.Row="2"
+                 Grid.Column="1"
+                 FontSize="15" 
+                 Margin="5,8,5,8"
+                  Padding="3,3,3,3"
+                 Text="{Binding Path= CurrentEmployee.Name}"/>
+
+        <TextBlock Text="Age: "
+                   Grid.Row="3"
+                   Grid.Column="0"
+                   FontSize="20"
+                   HorizontalAlignment="Right" Margin="5,8,5,8"/>
+
+        <TextBox Name="txtBAge"
+                 Grid.Row="3"
+                 Grid.Column="1"
+                 FontSize="15" 
+                 
+                 Margin="5,8,5,8"
+                  Padding="3,3,3,3"
+                 Text="{Binding Path=CurrentEmployee.Age}"/>
+
+        <StackPanel Grid.Row="4"
+                    Grid.Column="1"
+                    Orientation="Horizontal"
+                    >
+
+            <Button Name="btnAdd"
+                    Content="Add Employee" 
+                    Margin="5,8,5,8"
+                     Padding="3,3,3,3"
+                    
+                   />
+
+            <Button Name="btnDelete"
+                    Content="Delete Employee" 
+                    Margin="5,8,5,8"
+                     Padding="3,3,3,3"
+        
+                 />
+
+            <Button Name="btnSeach"
+                    Content="Search Employee" 
+                    Margin="5,8,5,8" 
+                    Padding="3,3,3,3"
+        
+                    />
+            <Button Name="btnUdate"
+                    Content="Update Employee"
+                    Margin="5,8,5,8"  
+                    Padding="3,3,3,3"
+                    
+        
+                     />
+
+
+        </StackPanel>
+
+        <TextBlock Name="txtDisplay"
+                 Grid.Row="5"
+                 Grid.Column="1"
+                 FontSize="15" Margin="5,8,5,8"  
+                 Padding="3,3,3,3"/>
+
+
+        <DataGrid Name="dgEmployees"
+                  Grid.Row="6"
+                  Grid.Column="1"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True" Margin="5,8,5,8" 
+                  Padding="3,3,3,3"
+                  ItemsSource="{Binding Path= EmployeesList}"
+                  >
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Employee ID" Binding="{Binding Path= Id}" Width="auto"/>
+                <DataGridTextColumn Header="employee Name" Binding="{Binding Path= EmployeeName}" Width="auto"/>
+                <DataGridTextColumn Header="Employee Age" Binding="{Binding Path= Age}" Width="auto"/>
+
+            </DataGrid.Columns>
+
+
+        </DataGrid>
+
+
+
+    </Grid>
+</UserControl>

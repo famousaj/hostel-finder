@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Details</title>
+  <link rel="stylesheet" href="../style/view-details.css">
+  <link rel="stylesheet" href="../style/indexstyle.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+<header class="navbar">
+  <div class="logo">Hostel Finder</div>
+  <nav> 
+    <a href="../../index.html">Hostels</a>
+    <a href="#">Bookmarks</a>
+    <a href="#">Bookings</a>
+    <a href="#">Contact</a>
+
+    <!-- User Menu -->
+    <div class="user-menu">
+      <span class="user-icon"> <img src="../assets/profileoutline.png" alt="" style="width: 30px; height: 30px; "></span>
+      <span id="userText"></span>
+      <div class="dropdown" id="userDropdown">
+        <p id="welcomeText"></p>
+        <a href="#" id="signOut" >Sign Out</a>
+        <a href="./signin.html" id="signIn">Sign In</a>
+      </div>
+    </div>
+  </nav>
+</header>
+  
+  <a href="/index.html" class="back-arrow">
+  ← Back to Hostels
+</a>
+
+  <div class="details-container">
+    <!-- Left Section -->
+    <div class="details-left">
+      <div class="image-slider">
+        <img src="hostel1.jpg" alt="Hostel Image" class="active">
+        <img src="hostel2.jpg" alt="Hostel Image">
+        <img src="hostel3.jpg" alt="Hostel Image">
+      </div>
+      <span class="bookmark-icon">♡</span>
+    </div>
+
+    <!-- Right Section -->
+    <div class="details-right">
+      <h2 class="hostel-name">Campus View Residence</h2>
+      <p class="location">123 College Street, Nairobi</p>
+      <p class="university">Closest University: University of Nairobi</p>
+      <p class="distance">Distance: 0.5 KM</p>
+      <p class="rent">Rent: KES 15,000 / month</p>
+      <p class="rooms">Rooms: 1</p>
+      <p class="roommates">Roommates: 1</p>
+
+      <div class="actions">
+        <a href="https://maps.google.com" target="_blank" class="btn">View on Google Maps</a>
+        <button class="btn-primary">Book Hostel Tour</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Book Tour Modal -->
+<div id="bookTourModal" class="modal">
+  <div class="modal-content">
+    <h2>Choose Agent Type</h2>
+    <p>Select how you'd like to tour this hostel. An agent will be automatically assigned.</p>
+    
+    <!-- Date/Time Picker -->
+    <label for="tourDate">Select Date & Time:</label>
+    <input type="datetime-local" id="tourDate" required>
+
+    <div class="modal-actions">
+      <button id="physicalGuide" class="btn-primary">🚶 Physical Guide (In-Person Tour) Ksh: 500</button>
+      <button id="virtualGuide" class="btn-secondary">💻 Virtual Guide (Video Call Tour) Ksh: 300</button>
+      <button id="cancelModal" class="btn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  <script src="../scripts/view-details.js" type="module"> </script>
+</body>
+</html>
